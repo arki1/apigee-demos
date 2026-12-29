@@ -18,12 +18,23 @@
   },
   "homepage": "https://github.com/ronoaldo/apigee-demos#readme",
   "dependencies": {
-    "@cucumber/cucumber": "^10.3.1",
-    "@cucumber/pretty-formatter": "^1.0.0",
-    "@xmldom/xmldom": "^0.8.10",
-    "apickli": "^3.0.2",
-    "apigeelint": "^2.84.6",
-    "mocha": "^10.2.0",
-    "xpath": "^0.0.34"
+    "@cucumber/cucumber": "^13.3.0",
+    "@cucumber/pretty-formatter": "^4.3.0",
+    "@xmldom/xmldom": "^0.9.12",
+    "apickli": "^3.0.3",
+    "apigeelint": "^2.85.1",
+    "mocha": "^12.0.3",
+    "xpath": "^0.1.0"
+  },
+  "overrides": {
+    "validator": "^13.7.0",
+    "qs": "^6.5.3",
+    "tough-cookie": "^4.1.3",
+    "body-parser": "^1.20.3",
+    "path-to-regexp": "^3.3.0",
+    "jsonpath-plus": "^10.2.0",
+    "multer": "^2.0.1",
+    "underscore": "^1.13.8",
+    "adm-zip": "^0.6.0"
   }
 }
